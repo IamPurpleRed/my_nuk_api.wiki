@@ -1,9 +1,19 @@
+### v0.4.2-beta (2021/09/14):
+- 此版本之後將不會再新增/修改任何E平台1.0相關程式碼，詳情請見 issue #3
+- 以下兩個路由request方法將從GET變成POST
+  - /api/courses
+  - /api/grades
+- 新增API功能：
+  - /api/courses新增channel 1路由
+  - /verification新增channel 2，用來取得教務系統的sessionID
+- 持續改良程式碼，刪除不必要的變數
+
 ### v0.4.1-beta (2021/09/11):
 - 修正/api/courses路由回傳的json格式漏掉status參數，此漏洞將導致my_nuk應用程式不好判斷爬蟲是否正常運行
 
 ### v0.4-beta (2021/09/08):
 - 新增API功能：取得當前學期的所有課程(/api/courses)
-  - 以完成E平台1.0通道(channel 2)
+  - 已完成E平台1.0通道(channel 2)
   - 因為E平台1.0的速率大幅影響爬蟲效率，因此沒有爬取授課教授
   - 未來預期再開通2個通道(channel 1: 選課系統 & channel 3: E平台3.0)
 - 新增網頁：使用者能查看當前學期的所有課程(/user/courses)
